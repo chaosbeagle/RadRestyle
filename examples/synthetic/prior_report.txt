@@ -1,0 +1,14 @@
+CLINICAL INFORMATION:
+Follow-up chest CT.
+
+EXAM:
+CT chest without contrast.
+
+COMPARISON:
+Prior CT chest dated YYYY-MM-DD.
+
+FINDINGS:
+Postoperative changes are present in the left upper lung. No definite local recurrence is identified. Several tiny bilateral pulmonary nodules are unchanged, measuring up to 4 mm. Mild linear scarring is present in the lingula. No pleural effusion. No enlarged thoracic lymph nodes. No destructive osseous lesion.
+
+IMPRESSION:
+No interval change. Stable tiny bilateral pulmonary nodules. No evidence of local recurrence.

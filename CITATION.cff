@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+title: RadRestyle
+message: If you use this framework, please cite the repository.
+type: software
+authors:
+  - name: RadRestyle contributors
+repository-code: https://github.com/radrestyle/RadRestyle
+abstract: A fact-ledger framework for human-in-the-loop radiology report restyling.
+license: MIT

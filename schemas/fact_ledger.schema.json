@@ -1,0 +1,95 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/radrestyle/radrestyle/schemas/fact_ledger.schema.json",
+  "title": "RadRestyle Fact Ledger",
+  "type": "object",
+  "required": ["case_id", "source_type", "facts"],
+  "properties": {
+    "case_id": {
+      "type": "string"
+    },
+    "source_type": {
+      "type": "string",
+      "enum": ["prior_report", "synthetic_example", "reviewer_entered"]
+    },
+    "modality": {
+      "type": "string"
+    },
+    "body_region": {
+      "type": "string"
+    },
+    "comparison": {
+      "type": "string"
+    },
+    "facts": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/fact"
+      }
+    },
+    "review": {
+      "type": "object",
+      "properties": {
+        "reviewer_role": {
+          "type": "string"
+        },
+        "status": {
+          "type": "string",
+          "enum": ["draft", "reviewed", "final"]
+        },
+        "notes": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": true
+    }
+  },
+  "additionalProperties": true,
+  "$defs": {
+    "fact": {
+      "type": "object",
+      "required": ["id", "action", "finding", "evidence", "confidence", "requires_review"],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^F[0-9]{3,}$"
+        },
+        "action": {
+          "type": "string",
+          "enum": ["keep", "revise", "add", "remove"]
+        },
+        "anatomy": {
+          "type": "string"
+        },
+        "finding": {
+          "type": "string"
+        },
+        "measure": {
+          "type": "string"
+        },
+        "temporal_status": {
+          "type": "string",
+          "enum": ["stable", "improved", "worsened", "new", "resolved", "unchanged", "unknown"]
+        },
+        "evidence": {
+          "type": "string"
+        },
+        "confidence": {
+          "type": "string",
+          "enum": ["low", "medium", "high"]
+        },
+        "requires_review": {
+          "type": "boolean"
+        },
+        "reviewer_note": {
+          "type": "string"
+        },
+        "section_target": {
+          "type": "string",
+          "enum": ["clinical_information", "exam", "comparison", "findings", "impression", "other"]
+        }
+      },
+      "additionalProperties": true
+    }
+  }
+}

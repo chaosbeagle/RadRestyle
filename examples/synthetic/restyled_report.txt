@@ -1,0 +1,18 @@
+CLINICAL INFORMATION:
+Follow-up chest CT.
+
+EXAM:
+CT chest without contrast.
+
+COMPARISON:
+Prior CT chest dated YYYY-MM-DD.
+
+FINDINGS:
+Postoperative changes are again noted in the left upper lung without definite local recurrence. Several tiny bilateral pulmonary nodules are stable, measuring up to 5 mm. Mild linear scarring is present in the lingula. No pleural effusion. No enlarged thoracic lymph nodes. No destructive osseous lesion.
+
+A new small focal ground-glass opacity is present in the right lower lobe and is favored inflammatory. This finding requires physician review before final reporting.
+
+IMPRESSION:
+1. Stable postoperative change in the left upper lung without definite local recurrence.
+2. Stable tiny bilateral pulmonary nodules, measuring up to 5 mm.
+3. New small right lower lobe ground-glass opacity, favored inflammatory; recommend physician review before finalization.

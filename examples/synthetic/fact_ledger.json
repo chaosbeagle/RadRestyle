@@ -1,0 +1,76 @@
+{
+  "case_id": "SYNTH-CHEST-001",
+  "source_type": "synthetic_example",
+  "modality": "CT",
+  "body_region": "chest",
+  "comparison": "Prior CT chest dated YYYY-MM-DD.",
+  "facts": [
+    {
+      "id": "F001",
+      "action": "keep",
+      "anatomy": "left upper lung",
+      "finding": "Postoperative changes are present without definite local recurrence.",
+      "measure": "",
+      "temporal_status": "unchanged",
+      "evidence": "Postoperative changes are present in the left upper lung. No definite local recurrence is identified.",
+      "confidence": "high",
+      "requires_review": false,
+      "section_target": "findings"
+    },
+    {
+      "id": "F002",
+      "action": "revise",
+      "anatomy": "bilateral lungs",
+      "finding": "Several tiny bilateral pulmonary nodules are stable, measuring up to 5 mm.",
+      "measure": "up to 5 mm",
+      "temporal_status": "stable",
+      "evidence": "Reviewer update: largest nodule now measures 5 mm and remains stable compared with prior imaging.",
+      "confidence": "high",
+      "requires_review": false,
+      "reviewer_note": "Updated size from 4 mm to 5 mm based on current encounter.",
+      "section_target": "findings"
+    },
+    {
+      "id": "F003",
+      "action": "keep",
+      "anatomy": "lingula",
+      "finding": "Mild linear scarring is present.",
+      "measure": "",
+      "temporal_status": "unchanged",
+      "evidence": "Mild linear scarring is present in the lingula.",
+      "confidence": "high",
+      "requires_review": false,
+      "section_target": "findings"
+    },
+    {
+      "id": "F004",
+      "action": "keep",
+      "anatomy": "pleural spaces",
+      "finding": "No pleural effusion.",
+      "measure": "",
+      "temporal_status": "unchanged",
+      "evidence": "No pleural effusion.",
+      "confidence": "high",
+      "requires_review": false,
+      "section_target": "findings"
+    },
+    {
+      "id": "F005",
+      "action": "add",
+      "anatomy": "right lower lobe",
+      "finding": "New focal ground-glass opacity is present and favored inflammatory.",
+      "measure": "",
+      "temporal_status": "new",
+      "evidence": "Reviewer update: current study shows a new small right lower lobe ground-glass opacity, favored inflammatory.",
+      "confidence": "medium",
+      "requires_review": true,
+      "reviewer_note": "Needs physician confirmation before final report.",
+      "section_target": "findings"
+    }
+  ],
+  "review": {
+    "reviewer_role": "radiologist",
+    "status": "draft",
+    "notes": "Synthetic example only."
+  }
+}
